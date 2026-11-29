@@ -1,0 +1,1 @@
+{"timestamp": "2026-11-29T10:06:17.639729+0000", "src_ip": "154.51.242.134", "dest_port": 80, "app_proto": "http", "url": "/?query=SELECT version()", "signature": "ET WEB_SERVER Possible Attempt to Get SQL Server Version in URI using SELECT VERSION", "country": "United States", "country_code": "US", "score": 100, "reports": 57}
