@@ -2,15 +2,15 @@
   "total_messages": 1,
   "messages": [
     {
-      "timestamp": "2026-11-28T02:45:39.279180+00:00",
-      "src_ip": "154.29.76.107",
-      "helo": "ehlo-95651.service",
-      "mail_from": "record@userecord.com> BODY=8BITMIME",
+      "timestamp": "2026-12-09T23:00:40.745400+00:00",
+      "src_ip": "149.245.192.36",
+      "helo": "vm-m-v3gjdbgqca",
+      "mail_from": "spameri@tiscali.it",
       "rcpt_to": [
-        "notification@kerryreturned.tw"
+        "spameri@tiscali.it"
       ],
       "auth": null,
-      "message_raw": "From: Record <record@userecord.com>\nTo: notification@kerryreturned.tw\nSubject: System Health Check NEW SCRIPT [PLAIN] KT4HWW 92424\nMIME-Version: 1.0\nContent-Type: multipart/alternative; boundary=\"boundary123\"\n\n--boundary123\nContent-Type: text/plain; charset=\"utf-8\"\n\nSystem Health Check NEW SCRIPT [PLAIN]\n\nSMTP: 92.4.163.49:25 NoDomain NoPTR\nConnection Way: PLAIN\nThe connection to your server was established successfully.\nReference Code: KT4HWW\n--boundary123\nContent-Type: text/html; charset=\"utf-8\"\n\n<html>\n<body>\n<h2>System Health Check NEW SCRIPT [PLAIN]</h2>\n<p><b>SMTP:</b> 92.4.163.49:25 NoDomain NoPTR</p>\n<p><b>Connection Way:</b> PLAIN</p>\n<p>The connection to your server was established successfully.</p>\n<p><b>Reference Code:</b> KT4HWW</p>\n</body>\n</html>\n--boundary123--"
+      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Wed, 9 Dec 2026 23:00:50 +0000\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
     }
   ]
 }
