@@ -1,0 +1,27 @@
+{
+  "total_messages": 2,
+  "messages": [
+    {
+      "timestamp": "2026-12-11T20:54:06.132795+00:00",
+      "src_ip": "149.245.193.118",
+      "helo": "vm-m-k2qpzav1",
+      "mail_from": "spameri@tiscali.it",
+      "rcpt_to": [
+        "spameri@tiscali.it"
+      ],
+      "auth": null,
+      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Fri, 11 Dec 2026 12:54:06 -0800\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
+    },
+    {
+      "timestamp": "2026-12-11T22:48:44.930898+00:00",
+      "src_ip": "172.96.181.191",
+      "helo": "[172.96.181.191]",
+      "mail_from": "dpr@priv8shop.com> size=83",
+      "rcpt_to": [
+        "kingebonic2019@yahoo.com"
+      ],
+      "auth": null,
+      "message_raw": "Subject: Email Tester !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+    }
+  ]
+}
