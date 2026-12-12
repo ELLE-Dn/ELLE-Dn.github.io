@@ -2,26 +2,26 @@
   "total_messages": 2,
   "messages": [
     {
-      "timestamp": "2026-12-11T20:54:06.132795+00:00",
-      "src_ip": "149.245.193.118",
-      "helo": "vm-m-k2qpzav1",
-      "mail_from": "spameri@tiscali.it",
+      "timestamp": "2026-12-12T13:59:23.131149+00:00",
+      "src_ip": "196.251.121.158",
+      "helo": "[196.251.121.158]",
+      "mail_from": "info@sample.com> size=81",
       "rcpt_to": [
-        "spameri@tiscali.it"
+        "onyisouth1@hotmail.com"
       ],
       "auth": null,
-      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Fri, 11 Dec 2026 12:54:06 -0800\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
+      "message_raw": "Subject: VALID SMTP !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
     },
     {
-      "timestamp": "2026-12-11T22:48:44.930898+00:00",
-      "src_ip": "172.96.181.191",
-      "helo": "[172.96.181.191]",
-      "mail_from": "dpr@priv8shop.com> size=83",
+      "timestamp": "2026-12-12T20:00:58.367412+00:00",
+      "src_ip": "102.220.160.146",
+      "helo": "ehlo-91409.service",
+      "mail_from": "notify@usenotify.com> BODY=8BITMIME",
       "rcpt_to": [
-        "kingebonic2019@yahoo.com"
+        "notification@kerryreturned.tw"
       ],
       "auth": null,
-      "message_raw": "Subject: Email Tester !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+      "message_raw": "From: Notify <notify@usenotify.com>\nTo: notification@kerryreturned.tw\nSubject: Infrastructure Notification NEW SCRIPT [PLAIN] 88BZPV 59398\nMIME-Version: 1.0\nContent-Type: multipart/alternative; boundary=\"boundary123\"\n\n--boundary123\nContent-Type: text/plain; charset=\"utf-8\"\n\nInfrastructure Notification NEW SCRIPT [PLAIN]\n\nSMTP: 92.4.163.49:25 NoDomain NoPTR\nConnection Way: PLAIN\nThe connection to your server was established successfully.\nReference Code: 88BZPV\n--boundary123\nContent-Type: text/html; charset=\"utf-8\"\n\n<html>\n<body>\n<h2>Infrastructure Notification NEW SCRIPT [PLAIN]</h2>\n<p><b>SMTP:</b> 92.4.163.49:25 NoDomain NoPTR</p>\n<p><b>Connection Way:</b> PLAIN</p>\n<p>The connection to your server was established successfully.</p>\n<p><b>Reference Code:</b> 88BZPV</p>\n</body>\n</html>\n--boundary123--"
     }
   ]
 }
