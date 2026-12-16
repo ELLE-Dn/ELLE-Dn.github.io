@@ -1,4 +1,27 @@
 {
-  "total_messages": 0,
-  "messages": []
+  "total_messages": 2,
+  "messages": [
+    {
+      "timestamp": "2026-12-16T05:58:00.050826+00:00",
+      "src_ip": "149.245.193.159",
+      "helo": "vm-m-31716fugca",
+      "mail_from": "spameri@tiscali.it",
+      "rcpt_to": [
+        "spameri@tiscali.it"
+      ],
+      "auth": null,
+      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Wed, 16 Dec 2026 05:58:12 +0000\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
+    },
+    {
+      "timestamp": "2026-12-16T21:49:39.029573+00:00",
+      "src_ip": "196.251.121.158",
+      "helo": "[196.251.121.158]",
+      "mail_from": "info@sample.com> size=81",
+      "rcpt_to": [
+        "mrpeterjohn003@hotmail.com"
+      ],
+      "auth": null,
+      "message_raw": "Subject: VALID SMTP !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+    }
+  ]
 }
