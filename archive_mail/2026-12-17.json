@@ -1,0 +1,38 @@
+{
+  "total_messages": 3,
+  "messages": [
+    {
+      "timestamp": "2026-12-17T07:45:44.818015+00:00",
+      "src_ip": "172.96.181.191",
+      "helo": "[172.96.181.191]",
+      "mail_from": "dpr@priv8shop.com> size=83",
+      "rcpt_to": [
+        "kingebonic2019@yahoo.com"
+      ],
+      "auth": null,
+      "message_raw": "Subject: Email Tester !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+    },
+    {
+      "timestamp": "2026-12-17T08:47:13.686699+00:00",
+      "src_ip": "141.98.9.33",
+      "helo": "[141.98.9.33]",
+      "mail_from": "info@sample.com> size=81",
+      "rcpt_to": [
+        "kingben221@proton.me"
+      ],
+      "auth": null,
+      "message_raw": "Subject: VALID SMTP !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+    },
+    {
+      "timestamp": "2026-12-17T17:05:32.790948+00:00",
+      "src_ip": "196.251.121.158",
+      "helo": "[196.251.121.158]",
+      "mail_from": "info@sample.com> size=81",
+      "rcpt_to": [
+        "fbicounterterrorism1@hotmail.com"
+      ],
+      "auth": null,
+      "message_raw": "Subject: VALID SMTP !\n\n('Email delivered from', '92.4.163.49', 'with port', 25)"
+    }
+  ]
+}
