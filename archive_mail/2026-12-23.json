@@ -1,0 +1,27 @@
+{
+  "total_messages": 2,
+  "messages": [
+    {
+      "timestamp": "2026-12-23T08:32:35.106705+00:00",
+      "src_ip": "149.245.192.91",
+      "helo": "vm-m-1ud2l3xjfr",
+      "mail_from": "spameri@tiscali.it",
+      "rcpt_to": [
+        "spameri@tiscali.it"
+      ],
+      "auth": null,
+      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Wed, 23 Dec 2026 08:32:32 +0000\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
+    },
+    {
+      "timestamp": "2026-12-23T15:32:34.257347+00:00",
+      "src_ip": "149.245.192.91",
+      "helo": "vm-m-1ud2l3xjfr",
+      "mail_from": "spameri@tiscali.it",
+      "rcpt_to": [
+        "spameri@tiscali.it"
+      ],
+      "auth": null,
+      "message_raw": "From: spameri@tiscali.it\nSubject: 92.4.163.49\nTo: spameri@tiscali.it\nDate: Wed, 23 Dec 2026 15:32:30 +0000\nX-Priority: 3\nX-Library: Indy 8.0.25\n\nt_Smtp.LocalIP"
+    }
+  ]
+}
