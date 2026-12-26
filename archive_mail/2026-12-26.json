@@ -1,0 +1,41 @@
+{
+  "total_messages": 3,
+  "messages": [
+    {
+      "timestamp": "2026-12-26T08:08:13.383579+00:00",
+      "src_ip": "62.60.130.235",
+      "helo": "D-300",
+      "mail_from": "test@example.com",
+      "rcpt_to": [
+        "m41lt35ter@outlook.com",
+        "webmail663@gmail.com"
+      ],
+      "auth": null,
+      "message_raw": "From: test@example.com\nTo: webmail663@gmail.com\nSubject: NoAuth 92.4.163.49\n\nServer: 92.4.163.49:25 - test"
+    },
+    {
+      "timestamp": "2026-12-26T15:00:13.239680+00:00",
+      "src_ip": "62.60.130.233",
+      "helo": "host-440",
+      "mail_from": "test@example.com",
+      "rcpt_to": [
+        "m41lt35ter@outlook.com",
+        "webmail663@gmail.com"
+      ],
+      "auth": null,
+      "message_raw": "From: test@example.com\nTo: webmail663@gmail.com\nSubject: NoAuth 92.4.163.49\n\nServer: 92.4.163.49:25 - info"
+    },
+    {
+      "timestamp": "2026-12-26T16:03:21.983458+00:00",
+      "src_ip": "62.60.130.235",
+      "helo": "D-300",
+      "mail_from": "test@example.com",
+      "rcpt_to": [
+        "m41lt35ter@outlook.com",
+        "webmail663@gmail.com"
+      ],
+      "auth": null,
+      "message_raw": "From: test@example.com\nTo: webmail663@gmail.com\nSubject: NoAuth 92.4.163.49\n\nServer: 92.4.163.49:25 - admin"
+    }
+  ]
+}
